@@ -1,5 +1,6 @@
 # Sistema-agendamento
 Sistema de Agendamento Este projeto é um sistema de agendamento online desenvolvido com Python (FastAPI) no backend, PostgreSQL como banco de dados e React no frontend.
+
 🎯 Objetivo
 Facilitar o gerenciamento de horários e serviços, permitindo que usuários façam agendamentos, editem ou cancelem compromissos de forma simples e rápida.
 
